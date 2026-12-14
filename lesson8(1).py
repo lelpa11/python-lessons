@@ -8,3 +8,5 @@ def get_names(names_list):
 users = ['Тима', 'Бот', 'Варя']
 na = get_names(users)
 print (na)
+
+x = int('5')

@@ -7,3 +7,5 @@ elif age >= 18 and zp >= 500:
      print (f'Одобрим с получителем.')
 else:
      print ('Отказ.')
+
+x = int('5')
